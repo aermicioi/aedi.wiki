@@ -1,4 +1,3 @@
-# Dependencies
 This tutorial will show how to register several components, and reference them
 as dependencies.
 
