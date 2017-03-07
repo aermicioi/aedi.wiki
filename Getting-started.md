@@ -1,5 +1,3 @@
-# Aedi, a dependency injection library.
-
 Aedi is a dependency injection library. It does provide a set of containers that do
 IoC, and an interface to configure application components (structs, objects, etc.) 
 
