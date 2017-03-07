@@ -1,5 +1,3 @@
-# Interface registration
-
 In this tutorial, we will talk about design loosely coupled components and
 how Aedi can help in doing this. This tutorial will teach how to register
 components by their interface.
