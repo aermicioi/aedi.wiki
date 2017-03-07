@@ -77,12 +77,13 @@ Now, let's register components needed by car, and the car itself:
 ```
 
 Take a notice at how car was configured:
-- Note first line in car configuration, tells container to register it.
-- The second line, configures car to be constructed using Size component 
+
+1. Note first line in car configuration, tells container to register it.
+2. The second line, configures car to be constructed using Size component 
         present in container. To denote a dependency present in container
         `lref!Type` was used, which references a component identified by
         it's type in container.
-- Thirld line injects Color component into car.
+3. Thirld line injects Color component into car.
 
 Once all components are registered in container, it itself should be booted:
 
