@@ -110,6 +110,7 @@ Color:	Color(0, 0, 255)
 
 Check example below. Play with it, to get the gist of named components.
 
+### Full example
 ```D
 module app;
 
