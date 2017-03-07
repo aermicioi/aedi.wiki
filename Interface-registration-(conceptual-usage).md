@@ -319,6 +319,7 @@ vrrrPft
 
 Try example below. Modify it, play with to get the gist of DI pattern.
 
+### Full example
 ```D
 module app;
 
