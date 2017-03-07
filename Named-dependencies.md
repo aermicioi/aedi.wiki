@@ -1,4 +1,3 @@
-# Named dependencies
 This tutorial will show how to register a component with custom identity in container, and
 how to reference components with custom identities. The tutorial is based on car 
 simulation presented in previous example, and will continue to improve it.
