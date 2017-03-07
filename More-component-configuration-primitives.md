@@ -1,5 +1,3 @@
-# Component configuration primitives
-
 Examples up to this point used only `.constructor` and `.set` methods to configure
 a component from container. Beside those two methods Aedi does provide other ways
 to configure your component. Those are present in following list:
