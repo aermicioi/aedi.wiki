@@ -1,3 +1,7 @@
+# Tutorial course
+
+**[Home](https://github.com/aermicioi/aedi/wiki)**
+
 **[Getting started](https://github.com/aermicioi/aedi/wiki/Getting-started)**
 
 **[Dependencies](https://github.com/aermicioi/aedi/wiki/Dependencies)**
