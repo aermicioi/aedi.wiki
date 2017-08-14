@@ -17,11 +17,11 @@ Both cars are identified in container by their type.
 ```d
     register!Car
         .construct(lref!Size)
-        .set!""color""(lref!Color);
+        .set!"color"(lref!Color);
 
     register!Car
         .construct(lref!Size)
-        .set!""color""(Color(0, 0, 0));
+        .set!"color"(Color(0, 0, 0));
 ```
 
 Running in modified container configuration in context of previous tutorial's example will end
@@ -42,37 +42,37 @@ implements by inserting desired interface before the type of registered componen
 
 ```d
 with (container.configure) {
-    register!Color(""color.green"") // Register "green" color into container.
-        .set!""r""(cast(ubyte) 0)
-        .set!""g""(cast(ubyte) 255)
-        .set!""b""(cast(ubyte) 0);
+    register!Color("color.green") // Register "green" color into container.
+        .set!"r"(cast(ubyte) 0)
+        .set!"g"(cast(ubyte) 255)
+        .set!"b"(cast(ubyte) 0);
 
-    register!Color(""color.blue"") // Register "blue" color into container.
-        .set!""r""(cast(ubyte) 0)
-        .set!""g""(cast(ubyte) 0)
-        .set!""b""(cast(ubyte) 255);
+    register!Color("color.blue") // Register "blue" color into container.
+        .set!"r"(cast(ubyte) 0)
+        .set!"g"(cast(ubyte) 0)
+        .set!"b"(cast(ubyte) 255);
 
-    register!Size(""size.sedan"") // Register a size of a generic "sedan" into container
-        .set!""width""(200UL)
-        .set!""height""(150UL)
-        .set!""length""(500UL);
+    register!Size("size.sedan") // Register a size of a generic "sedan" into container
+        .set!"width"(200UL)
+        .set!"height"(150UL)
+        .set!"length"(500UL);
 
-    register!Size(""size.smart_car"") // Register a size of a generic smart car into container
-        .set!""width""(200UL)
-        .set!""height""(150UL)
-        .set!""length""(300UL);
+    register!Size("size.smart_car") // Register a size of a generic smart car into container
+        .set!"width"(200UL)
+        .set!"height"(150UL)
+        .set!"length"(300UL);
 
-    register!Car(""sedan.green"") // Register a car with sedan sizes and of green color.
-        .construct(""size.sedan"".lref)
-        .set!""color""(""color.green"".lref);
+    register!Car("sedan.green") // Register a car with sedan sizes and of green color.
+        .construct("size.sedan".lref)
+        .set!"color"("color.green".lref);
 
-    register!Car(""smarty.blue"") // Register a car with smart car sizes and of a blue color.
-        .construct(""size.smart_car"".lref)
-        .set!""color""(""color.blue"".lref);
+    register!Car("smarty.blue") // Register a car with smart car sizes and of a blue color.
+        .construct("size.smart_car".lref)
+        .set!"color"("color.blue".lref);
 
-    register!Car(""sedan.blue"") // Register a car with sedan car sizes and of a blue color.
-        .construct(""size.sedan"".lref)
-        .set!""color""(""color.blue"".lref);
+    register!Car("sedan.blue") // Register a car with sedan car sizes and of a blue color.
+        .construct("size.sedan".lref)
+        .set!"color"("color.blue".lref);
 }
 ```
 
