@@ -15,9 +15,9 @@ Lets start with first one from list, which is `autowire` method.
 From it's name we can deduce that it automates wiring of components somehow.
 But how does it do this? Let's register a car using old `set` and `construct` methods:
 ```d
-    register!Car(""sedan.engine.default"")
+    register!Car("sedan.engine.default")
         .construct(lref!Size, lref!Engine)
-        .set!""color""(lref!Color);
+        .set!"color"(lref!Color);
 ```
 
 ## Autowire: 
@@ -30,9 +30,9 @@ And here comes into play `autowire` configuration method, which handles referenc
 component by type on behalf of developer that creates the configuration, like in example below:
 
 ```d
-register!Car(""sedan.engine.default"") // Register a car with a default engine.
+register!Car("sedan.engine.default") // Register a car with a default engine.
     .autowire() // Construct Car using default implementation of a size, and engine.
-    .autowire!""color""(); // Inject default implementation of a Color.
+    .autowire!"color"(); // Inject default implementation of a Color.
 ```
 
 In current implementation of autowired due to limitations of current compiler’s compile time
@@ -55,8 +55,8 @@ method of a factory, or by using an instance of a factory. In example usage of `
 is shown:
 
 ```d
-register!Car(""car_manufacturer.product.sedan"") // Register a car with gasoline engine
-    .factoryMethod!(CarManufacturer, ""manufacture"")(lref!CarManufacturer, ""size.sedan"".lref);
+register!Car("car_manufacturer.product.sedan") // Register a car with gasoline engine
+    .factoryMethod!(CarManufacturer, "manufacture")(lref!CarManufacturer, "size.sedan".lref);
 ```
 
 ## Callback: 
@@ -68,7 +68,7 @@ available configuration primitives. Example below shows how a callback can be us
 as a configuration primitive.
 
 ```d
-    register!Car(""sedan.engine.electric"") // Register a car with electric engine
+    register!Car("sedan.engine.electric") // Register a car with electric engine
         .callback(
             delegate (Locator!() loc) { // Let's construct our car using some custom logic that isn't possible to express with a simple construct method call.
                 Car car = new Car(loc.locate!Size, new ElectricEngine());
