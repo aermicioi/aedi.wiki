@@ -1,4 +1,4 @@
-## Usage
+## Usage:
 Having a framework that creates and wire components is quite good. In previous tutorials,
 was explained how to inject compile time known data, and how to reference dependent components,
 but while designing a framework, or a library in conjunction with AEDI framework, exposing a set
