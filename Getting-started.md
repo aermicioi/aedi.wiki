@@ -26,9 +26,9 @@ Next, register and configure component into container:
 with (container.configure) {
 
     register!Color // Register color into container.
-        .set!""r""(cast(ubyte) 250) // Set red color to 250
-        .set!""g""(cast(ubyte) 210) // Set green color to 210
-        .set!""b""(cast(ubyte) 255); // Set blue color to 255
+        .set!"r"(cast(ubyte) 250) // Set red color to 250
+        .set!"g"(cast(ubyte) 210) // Set green color to 210
+        .set!"b"(cast(ubyte) 255); // Set blue color to 255
 }
 ```
 
