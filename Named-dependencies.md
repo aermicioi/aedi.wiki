@@ -80,8 +80,7 @@ To reference a component that has custom identity, in a configuration or reliant
 use `lref("custom-associated-identity")` notation. Seeing this type of reference, framework
 will attempt to search component by this identity, and serve it to component that is in con-
 struction. Thanks to unified function call syntax (UFCS) available in D programming language,
-lref("custom-associated-identity") can be rewritten into a more pleasant view `"custom-
--associated-identity".lref`. To extract manually a component with custom identity pass the
+lref("custom-associated-identity") can be rewritten into a more pleasant view `"custom-associated-identity".lref`. To extract manually a component with custom identity pass the
 identity to `locate` method as first argument, along with type of component.
 
 Running fixed version of configuration, will yield in printing all three cars from code above into
