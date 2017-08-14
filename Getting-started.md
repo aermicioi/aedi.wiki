@@ -35,9 +35,9 @@ with (container.configure) {
 }
 ```
 
-Configuration process begins with .configure in a with statement and afterwards
-component is registered by calling .register method on container with type of component.
-.set method sets component properties to specific values (setter injection in other words).
+Configuration process begins with `configure` in a with statement and afterwards
+component is registered by calling `register` method on container with type of component.
+`set` method sets component properties to specific values (setter injection in other words).
 Note the example ends in `;` which means that it's end of statement and Color registration/configuration.
 Once components are registered and configured, container needs to be booted (instantiated):
 
@@ -46,7 +46,7 @@ container.instantiate();
 ```
 
 Container during boot operation, will do various stuff, including creation and wiring of components
-between them. It is desired to call container.instantiate() after all application's components
+between them. It is desired to call `container.instantiate()` after all application's components
 have been registered into container, though a container can work even without calling it.
 
 Once container is booted, components in it are available for use.
