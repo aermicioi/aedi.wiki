@@ -67,18 +67,18 @@ SingletonContainer container = singleton(); // Creating container that will mana
 with (container.configure) {
 
     register!Color // Register color into container.
-        .set!""r""(cast(ubyte) 0) // Set red color to 0
-        .set!""g""(cast(ubyte) 255) // Set green color to 255
-        .set!""b""(cast(ubyte) 0); // Set blue color to 0
+        .set!"r"(cast(ubyte) 0) // Set red color to 0
+        .set!"g"(cast(ubyte) 255) // Set green color to 255
+        .set!"b"(cast(ubyte) 0); // Set blue color to 0
 
     register!Size // Register a size into container
-        .set!""width""(200UL) // As for color set width to 150.
-        .set!""height""(150UL)
-        .set!""length""(500UL);
+        .set!"width"(200UL) // As for color set width to 150.
+        .set!"height"(150UL)
+        .set!"length"(500UL);
 
     register!Car // Register a car in container
         .construct(lref!Size) // Construct car using size present in container
-        .set!""color""(lref!Color); // Set car color to color present in container.
+        .set!"color"(lref!Color); // Set car color to color present in container.
 }
 
 container.instantiate(); // Boot container (or prepare managed code/data).
