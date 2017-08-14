@@ -15,11 +15,11 @@ itself. Attempting to add another car to container like in example below, will f
 Both cars are identified in container by their type.
 
 ```d
-    container.register!Car
+    register!Car
         .construct(lref!Size)
         .set!""color""(lref!Color);
 
-    container.register!Car
+    register!Car
         .construct(lref!Size)
         .set!""color""(Color(0, 0, 0));
 ```
@@ -37,7 +37,7 @@ Color:	Color(0, 0, 0)
 Each registered component in a container is associated with an identity in it. In case with
 car for previous examples, the Car component is associated with identity representing it’s Type. To
 avoid associating a component by it’s type during registration, pass it’s identity as an argument to
-.register method, like in example below. A component can also be associated with an interface it
+`register` method, like in example below. A component can also be associated with an interface it
 implements by inserting desired interface before the type of registered component.
 
 ```d
