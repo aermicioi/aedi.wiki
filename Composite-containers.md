@@ -21,29 +21,29 @@ Example below shows how two or more containers can be joined together, configure
 and used to instantiate required components.
 ```d
 auto container = aggregate( // Create a joint container hosting other two containers
-        singleton(), ""singleton"", // Create singleton container, and store it in joint container by "singleton" identity
-        prototype(), ""prototype"" // Create prototype container, and store it in joint container by "prototype" identity
+        singleton(), "singleton", // Create singleton container, and store it in joint container by "singleton" identity
+        prototype(), "prototype" // Create prototype container, and store it in joint container by "prototype" identity
     );
 
-with (container.configure(""singleton"")) { // Configure singleton container
+with (container.configure("singleton")) { // Configure singleton container
 
     // ...
 
     register!Car
         .autowire
-        .autowire!""color""
-        .set!""frontLeft""(lref!Tire)
-        .set!""frontRight""(lref!Tire)
-        .set!""backLeft""(lref!Tire)
-        .set!""backRight""(lref!Tire);
+        .autowire!"color"
+        .set!"frontLeft"(lref!Tire)
+        .set!"frontRight"(lref!Tire)
+        .set!"backLeft"(lref!Tire)
+        .set!"backRight"(lref!Tire);
 }
 
-with (container.configure(""prototype"")) { // Configure prototype container
+with (container.configure("prototype")) { // Configure prototype container
 
     register!Tire // Registering Tire into "prototype" container used by aggregate container
-        .set!""size""(17)
-        .set!""pressure""(3.0)
-        .set!""vendor""(""divine tire"");
+        .set!"size"(17)
+        .set!"pressure"(3.0)
+        .set!"vendor"("divine tire");
 }
 
 //...
