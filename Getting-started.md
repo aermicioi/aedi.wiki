@@ -1,6 +1,3 @@
-Aedi is a dependency injection framework. It does provide a set of containers that do
-IoC, and an interface to configure application components (structs, objects, etc.) managed by framework.
-
 ## Aim
 
 The aim of library is to provide a dependency injection solution that is
