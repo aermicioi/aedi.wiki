@@ -8,8 +8,6 @@
 
 **[Named dependencies](https://github.com/aermicioi/aedi/wiki/Named-dependencies)**
 
-**[Interface registration](https://github.com/aermicioi/aedi/wiki/Interface-registration-(conceptual-usage))**
-
 **[More component configuration primitives](https://github.com/aermicioi/aedi/wiki/More-component-configuration-primitives)**
 
 **[Composite containers](https://github.com/aermicioi/aedi/wiki/Composite-containers)**
