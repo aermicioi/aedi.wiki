@@ -58,7 +58,7 @@ class Car {
                 function (Locator!() locator, ref Car configured) {
                     configured.frontRight = locator.locate!Tire;
                 }
-            )
+            ) // Use a callback to configure the property, or entire object. Can be attached anywhere on component
             Car frontRight(Tire frontRight) @safe nothrow {
             	this.frontRight_ = frontRight;
 
