@@ -14,6 +14,8 @@
 
 **[Value container](https://github.com/aermicioi/aedi/wiki/Value-container)**
 
+**[Annotation based configuration](https://github.com/aermicioi/aedi/wiki/Annotation-based-configuration)**
+
 **[Decorated containers](https://github.com/aermicioi/aedi/wiki/Decorated-containers)**
 
 **[Extending component factory](https://github.com/aermicioi/aedi/wiki/Extending-component-factory)**
