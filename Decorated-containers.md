@@ -91,14 +91,14 @@ auto containerWithProfiles() {
 ```
 
 The profile based container is assembled from 3 switchable containers, and a subscribable
-composite container. When the application is booted up, the code from main loads into container
+composite container. When the application is booted up, the code from `main(string[] args)` loads into container
 "profile" argument. Afterwards components are registered into container, and for each profile,
 the profiled components are registered in respective gasoline, electric, diesel containers. Once this
 is finished, the container is instantiated using `intantiate` method. During instantiation phase,
 subscribable composite container fires an pre-instantiation event on which, a delegate is attached, that
 checks for "profile" argument, and enables the container identified by value in profile container.
 In such a way most of conditional chains such as switch or if are avoided, furthermore the approach
-could be scaled indefinitely without hindering the expressivity of implementation.
+could be scaled indefinitely without hindering the expressibility of implementation.
 
 Both subscribable and switchable containers, are decorators over more basic ones, and can be
 used with all containers present from framework. They can be nested in any order desired, by the
