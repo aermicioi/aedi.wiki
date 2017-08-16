@@ -49,8 +49,7 @@ shown below and consists of following steps:
 //    ..............car example code..............
 ```
 
-Quite straitforward implementation is shown here. The application takes argument from com-
-mand line, switches on it, and registers different set of components for car, based on argument of
+Quite straitforward implementation is shown here. The application takes argument from command line, switches on it, and registers different set of components for car, based on argument of
 command line. Though for simplistic usage, the approach is quite useful, yet in cases when the
 control over container instantiation is not handled by the client code, but by a third party container,
 such a straightforward approach becomes quite complicated. For such cases the framework does pro-
