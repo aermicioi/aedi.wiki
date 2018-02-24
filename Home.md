@@ -6,7 +6,7 @@ IoC, and an interface to configure application components (structs, objects, etc
 To understand how to use Aedi, please follow this tutorial course:
 
 1. [Getting started](https://aermicioi.github.com/aedi/examples/minimal)
-2. [Dependencies](https://aermicioi.github.com/aedi/examplesdependencies)
+2. [Dependencies](https://aermicioi.github.com/aedi/examples/dependencies)
 3. [Named dependencies](https://aermicioi.github.com/aedi/examples/named_dependencies)
 4. [More component configuration primitives](https://aermicioi.github.com/aedi/examples/configuration_primitives)
 5. [Composite containers](https://aermicioi.github.com/aedi/examples/multiple_containers)
